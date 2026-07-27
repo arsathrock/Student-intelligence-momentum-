@@ -3,10 +3,6 @@
 
 ### *Transforming Students into Career-Ready Professionals*
 
-![Status](https://img.shields.io/badge/Status-In%20Development-00C853)
-![Version](https://img.shields.io/badge/Version-v1.0-00C853)
-![License](https://img.shields.io/badge/License-MIT-blue)
-
 ---
 
 **"Don't just track attendance. Build Momentum."**
