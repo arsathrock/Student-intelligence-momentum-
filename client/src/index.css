@@ -50,13 +50,10 @@
   }
 }
 
-<<<<<<< HEAD
 body {
   margin: 0;
 }
 
-=======
->>>>>>> fbe880908da0dcce131a2393967c5a0411eef9af
 #root {
   width: 1126px;
   max-width: 100%;
@@ -69,13 +66,6 @@ body {
   box-sizing: border-box;
 }
 
-<<<<<<< HEAD
-=======
-body {
-  margin: 0;
-}
-
->>>>>>> fbe880908da0dcce131a2393967c5a0411eef9af
 h1,
 h2 {
   font-family: var(--heading);
